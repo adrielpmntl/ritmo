@@ -1,4 +1,5 @@
 import BarraTopo from './componentes/BarraTopo/BarraTopo'
+import Hoje from './telas/Hoje/Hoje'
 import { useApp } from './useApp'
 import './App.css'
 
@@ -8,7 +9,7 @@ export default function App() {
   return (
     <div className="app">
       <BarraTopo tela={tela} onMudar={setTela} />
-      <main className="app-conteudo" />
+      <main className="app-conteudo">{tela === 'hoje' && <Hoje />}</main>
     </div>
   )
 }

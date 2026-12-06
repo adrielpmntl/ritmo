@@ -1,0 +1,51 @@
+.modal-fundo {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 72px 24px;
+  overflow-y: auto;
+}
+
+.modal {
+  width: 100%;
+  max-width: 560px;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio-caixa);
+  padding: 36px 40px 40px;
+}
+
+.modal-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.modal-titulo {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.modal-fechar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--raio);
+  font-size: 24px;
+  line-height: 1;
+  color: var(--texto-suave);
+  border: 1px solid var(--borda);
+  flex-shrink: 0;
+}
+
+.modal-fechar:hover {
+  color: var(--texto);
+  border-color: var(--verde);
+}

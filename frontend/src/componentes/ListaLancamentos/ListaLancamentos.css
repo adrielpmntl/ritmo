@@ -1,0 +1,35 @@
+.lancamentos-adicionar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.lancamentos-adicionar .campo {
+  flex: 1;
+}
+
+.lancamentos-erro {
+  margin-bottom: 20px;
+}
+
+.lancamentos-vazio {
+  padding: 16px 0;
+}
+
+.lancamentos-lista {
+  list-style: none;
+}
+
+.lancamentos-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--borda);
+  font-size: 18px;
+}
+
+.lancamentos-item:last-child {
+  border-bottom: none;
+}

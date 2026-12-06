@@ -1,0 +1,101 @@
+.form-tarefa {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-rotulo {
+  font-size: 13px;
+  color: var(--texto-suave);
+  letter-spacing: 0.02em;
+}
+
+.form-linha {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-linha .campo {
+  flex: 1;
+}
+
+.form-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-left: 20px;
+  border-left: 1px solid var(--borda);
+}
+
+.form-grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-botoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.opcao {
+  height: 40px;
+  padding: 0 18px;
+  border-radius: var(--raio);
+  border: 1px solid var(--borda);
+  color: var(--texto-suave);
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.opcao:hover:not(:disabled) {
+  color: var(--texto);
+}
+
+.opcao.ativa {
+  border-color: var(--verde);
+  color: var(--verde);
+}
+
+.opcao:disabled:not(.ativa) {
+  opacity: 0.35;
+}
+
+.dias {
+  display: flex;
+  gap: 8px;
+}
+
+.dia {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--raio);
+  border: 1px solid var(--borda);
+  color: var(--texto-suave);
+  font-weight: 500;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.dia:hover {
+  color: var(--texto);
+}
+
+.dia.ativo {
+  border-color: transparent;
+  background: var(--degrade) border-box;
+  color: var(--texto);
+}

@@ -1,0 +1,53 @@
+.hoje-topo {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.hoje-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hoje-erro {
+  margin-bottom: 24px;
+}
+
+.hoje-lista {
+  list-style: none;
+  border-top: 1px solid var(--borda);
+}
+
+.hoje-outras {
+  margin-top: 56px;
+}
+
+.hoje-outras-botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--texto-suave);
+  font-size: 15px;
+  padding: 6px 0;
+  margin-bottom: 16px;
+  transition: color 0.15s;
+}
+
+.hoje-outras-botao:hover {
+  color: var(--texto);
+}
+
+.hoje-seta {
+  display: inline-block;
+  font-size: 20px;
+  line-height: 1;
+  transition: transform 0.15s;
+}
+
+.hoje-seta.aberta {
+  transform: rotate(90deg);
+}

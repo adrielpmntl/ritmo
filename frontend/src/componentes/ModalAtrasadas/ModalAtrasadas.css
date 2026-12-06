@@ -1,0 +1,55 @@
+.atrasadas-erro {
+  margin-bottom: 20px;
+}
+
+.atrasadas-vazio {
+  padding: 16px 0;
+}
+
+.atrasadas-lista {
+  list-style: none;
+}
+
+.atrasadas-item {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--borda);
+}
+
+.atrasadas-item:first-child {
+  padding-top: 0;
+}
+
+.atrasadas-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.atrasadas-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.atrasadas-nome {
+  font-size: 19px;
+}
+
+.atrasadas-prazo {
+  font-size: 13px;
+  color: var(--texto-suave);
+}
+
+.atrasadas-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.atrasadas-data {
+  height: 34px;
+  font-size: 14px;
+}
