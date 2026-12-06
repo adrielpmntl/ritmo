@@ -25,4 +25,6 @@ func Registrar(mux *http.ServeMux, pool *pgxpool.Pool) {
 	mux.HandleFunc("POST /api/tarefas/{id}/registros", s.registrar)
 	mux.HandleFunc("DELETE /api/tarefas/{id}/registros", s.desmarcar)
 	mux.HandleFunc("DELETE /api/registros/{id}", s.apagarLancamento)
+	mux.HandleFunc("GET /api/progresso", s.progresso)
+	mux.HandleFunc("GET /api/calendario/{id}", s.calendario)
 }
