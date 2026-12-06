@@ -1,0 +1,9 @@
+.app {
+  min-height: 100vh;
+}
+
+.app-conteudo {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 72px 32px 120px;
+}
