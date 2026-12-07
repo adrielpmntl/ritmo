@@ -1,0 +1,27 @@
+services:
+  banco:
+    image: postgres:19-alpine
+    environment:
+      POSTGRES_USER: ritmo
+      POSTGRES_PASSWORD: ritmo
+      POSTGRES_DB: ritmo
+    volumes:
+      - dados:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ritmo -d ritmo"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+  app:
+    build: .
+    environment:
+      BANCO_URL: postgres://ritmo:ritmo@banco:5432/ritmo?sslmode=disable
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      banco:
+        condition: service_healthy
+
+volumes:
+  dados:

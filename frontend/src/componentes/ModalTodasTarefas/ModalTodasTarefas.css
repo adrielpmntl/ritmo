@@ -1,0 +1,45 @@
+.todas-erro {
+  margin-bottom: 20px;
+}
+
+.todas-vazio {
+  padding: 16px 0;
+}
+
+.todas-lista {
+  list-style: none;
+}
+
+.todas-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--borda);
+}
+
+.todas-item:first-child {
+  padding-top: 0;
+}
+
+.todas-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.todas-nome {
+  font-size: 18px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.todas-nome.concluida {
+  color: var(--texto-suave);
+}
+
+.todas-acoes {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}

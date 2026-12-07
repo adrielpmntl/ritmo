@@ -1,0 +1,13 @@
+.barra-progresso {
+  height: 14px;
+  border-radius: var(--raio);
+  background: var(--superficie-alta);
+  overflow: hidden;
+}
+
+.barra-progresso-preenchida {
+  height: 100%;
+  border-radius: var(--raio);
+  background: var(--degrade);
+  transition: width 0.4s ease;
+}
